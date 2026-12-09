@@ -1,6 +1,6 @@
 {
-  "latest": "2.1.6",
+  "latest": "2.1.7",
   "minimum": "2.1.0",
   "download_url": "https://github.com/reaksa2/mapdrawer/releases/latest/download/fiberroutedrawer.exe",
-  "notes": "Update route path widht to 2px"
+  "notes": "Update flexible relate to new excel form"
 }
